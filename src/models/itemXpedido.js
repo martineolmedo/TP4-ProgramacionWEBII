@@ -6,29 +6,29 @@ const ItemXPedido = sequelize.define('ItemXPedido', {
     type: DataTypes.INTEGER,
     primaryKey: true,
     autoIncrement: true,
-    allowNull: false
+    allowNull: true
   },
   cantidad: { 
     type: DataTypes.INTEGER, 
-    allowNull: false 
+    allowNull: true 
   },
   precioUnitario: { 
     type: DataTypes.DECIMAL, 
-    allowNull: false 
+    allowNull: true 
   },
   subtotal: { 
     type: DataTypes.DECIMAL, 
-    allowNull: false 
+    allowNull: true 
   },
 
   //FK
   idPedido: { 
     type: DataTypes.INTEGER, 
-    allowNull: false 
+    allowNull: true 
   },
   idProducto: { 
     type: DataTypes.INTEGER, 
-    allowNull: false 
+    allowNull: true 
   }
 });
 

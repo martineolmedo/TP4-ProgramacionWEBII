@@ -6,24 +6,24 @@ const Telefono = sequelize.define('Telefono', {
     type: DataTypes.INTEGER,
     primaryKey: true,
     autoIncrement: true,
-    allowNull: false
+    allowNull: true
   },
   caracteristica: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   numero: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   tipo:{
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   //FK
   idUsuario: { 
     type: DataTypes.INTEGER, 
-    allowNull: false 
+    allowNull: true 
   }
 });
 

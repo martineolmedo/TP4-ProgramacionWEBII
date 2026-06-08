@@ -6,29 +6,29 @@ const Pago = sequelize.define('Pago', {
     type: DataTypes.INTEGER,
     primaryKey: true,
     autoIncrement: true,
-    allowNull: false
+    allowNull: true
   },
   metodoPago: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   estadoPago: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   fechaPago:{
     type: DataTypes.DATE, 
-    allowNull: false 
+    allowNull: true 
   },
   monto: { 
     type: DataTypes.DECIMAL, 
-    allowNull: false 
+    allowNull: true 
   },
 
   //FK
   idPedido: { 
     type: DataTypes.INTEGER, 
-    allowNull: false 
+    allowNull: true 
   }
 });
 

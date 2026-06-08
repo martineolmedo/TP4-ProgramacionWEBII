@@ -6,17 +6,17 @@ const Carrito = sequelize.define('Carrito', {
     type: DataTypes.INTEGER,
     primaryKey: true,
     autoIncrement: true,
-    allowNull: false
+    allowNull: true
   },
   fechaCreacion: { 
     type: DataTypes.DATE, 
-    allowNull: false 
+    allowNull: true 
   },
 
   //FK
   idUsuario: {
     type: DataTypes.INTEGER,
-    allowNull: false
+    allowNull: true
   }
 });
 

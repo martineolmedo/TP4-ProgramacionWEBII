@@ -6,23 +6,23 @@ const Producto = sequelize.define('Producto', {
     type: DataTypes.INTEGER,
     primaryKey: true,
     autoIncrement: true,
-    allowNull: false
+    allowNull: true
   },
   nombre: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   descripcion: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   stock: { 
     type: DataTypes.INTEGER, 
-    allowNull: false 
+    allowNull: true 
   },
   imagen: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   precio: { 
     type: DataTypes.DECIMAL(10, 2),
@@ -32,7 +32,7 @@ const Producto = sequelize.define('Producto', {
   //FK
   idCategoria: { 
     type: DataTypes.INTEGER, 
-    allowNull: false 
+    allowNull: true 
   }
 });
 

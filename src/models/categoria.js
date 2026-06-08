@@ -6,15 +6,15 @@ const Categoria = sequelize.define('Categoria', {
     type: DataTypes.INTEGER,
     primaryKey: true,
     autoIncrement: true,
-    allowNull: false
+    allowNull: true
   },
   nombre: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   descripcion: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   }
 });
 

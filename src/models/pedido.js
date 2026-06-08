@@ -6,25 +6,25 @@ const Pedido = sequelize.define('Pedido', {
     type: DataTypes.INTEGER,
     primaryKey: true,
     autoIncrement: true,
-    allowNull: false
+    allowNull: true
   },
   estado: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   fechaPedido:{
     type: DataTypes.DATE, 
-    allowNull: false 
+    allowNull: true 
   },
   total: { 
     type: DataTypes.DECIMAL, 
-    allowNull: false 
+    allowNull: true 
   },
 
   //FK
   idUsuario: { 
     type: DataTypes.INTEGER, 
-    allowNull: false 
+    allowNull: true 
   }
 });
 

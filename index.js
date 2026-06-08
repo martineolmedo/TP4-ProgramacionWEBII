@@ -1,6 +1,5 @@
 import app from './src/app.js';
 import { sequelize, testConnection } from './src/config/database.js';
-import Product from './src/models/producto.js'; 
 
 const startServer = async () => {
   try {
@@ -8,7 +7,7 @@ const startServer = async () => {
     await testConnection();
 
     // Paso B: Crear tablas (si no existen)
-    await sequelize.sync({ force: false });
+    await sequelize.sync({ force: true });
     console.log('✅ Tablas sincronizadas');
 
     // Paso C: Abrir el puerto

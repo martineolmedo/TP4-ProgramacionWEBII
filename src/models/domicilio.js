@@ -6,36 +6,36 @@ const Domicilio = sequelize.define('Domicilio', {
     type: DataTypes.INTEGER,
     primaryKey: true,
     autoIncrement: true,
-    allowNull: false
+    allowNull: true
   },
   calle: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   numero: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   ciudad: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   provincia: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   codigoPostal: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   referencia: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   //FK
   idUsuario: { 
     type: DataTypes.INTEGER, 
-    allowNull: false 
+    allowNull: true 
   }
 });
 

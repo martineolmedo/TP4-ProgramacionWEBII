@@ -6,27 +6,27 @@ const Usuario = sequelize.define('Usuario', {
     type: DataTypes.INTEGER,
     primaryKey: true,
     autoIncrement: true,
-    allowNull: false
+    allowNull: true
   },
   nombre: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   apellido: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   email:{
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   password: { 
     type: DataTypes.STRING, 
-    allowNull: false 
+    allowNull: true 
   },
   fechaRegistro: { 
     type: DataTypes.DATE, 
-    allowNull: false 
+    allowNull: true 
   }
 });
 
